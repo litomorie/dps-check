@@ -1,0 +1,6646 @@
+{
+  "areaId": "3012",
+  "bossId": "18",
+  "encounterUnixEpoch": "1798630304",
+  "fightDuration": "1136",
+  "meterVersion": "3.0.21-phoenix",
+  "partyDps": "195763",
+  "mobs": [
+    {
+      "entityId": "3518437209731851",
+      "huntingZoneId": 3012,
+      "templateId": 18,
+      "abnormals": [
+        {
+          "id": 3012020,
+          "start": 0,
+          "end": 1136445,
+          "stack": 1
+        },
+        {
+          "id": 8888888,
+          "start": 0,
+          "end": 1136445,
+          "stack": 0
+        }
+      ]
+    }
+  ],
+  "players": [
+    {
+      "entityId": "140737671862609",
+      "templateId": 11001,
+      "playerId": 5947,
+      "playerServerId": 2800,
+      "playerName": "Shameless",
+      "playerServer": "Phoenix",
+      "guild": "Raize",
+      "playerClass": "Warrior",
+      "aggro": "99",
+      "playerAverageCritRate": "52",
+      "playerDeathDuration": "0",
+      "playerDeaths": "0",
+      "playerDps": "195763",
+      "playerTotalDamage": "222474918",
+      "playerTotalDamagePercentage": "100",
+      "dealtSkillLog": [
+        {
+          "type": 1,
+          "time": 0,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "73984"
+        },
+        {
+          "type": 1,
+          "time": 422,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 1816,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 2378,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 2780,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 8297,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 8922,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "85851"
+        },
+        {
+          "type": 1,
+          "time": 9279,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 14852,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 15410,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 15842,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 21334,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 21890,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 22312,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 23708,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 24279,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 24685,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 30193,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 30754,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 31170,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 36666,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 37217,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 37640,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 43144,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 43702,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 44108,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 45534,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 46091,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 46529,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 47903,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 48467,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 48888,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 50281,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 50861,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 51262,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 56760,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 57314,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 57732,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 63239,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 63795,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 64216,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 65611,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 66187,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 66593,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 72094,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 72675,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 73078,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "200319"
+        },
+        {
+          "type": 4,
+          "time": 78569,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 79139,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "85851"
+        },
+        {
+          "type": 1,
+          "time": 79546,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 80952,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 81529,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 81938,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 83320,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 83874,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 84294,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 85709,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 86279,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 86688,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 88083,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 88658,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 89076,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 94558,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 95108,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 95529,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 101037,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 101607,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 102014,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 103416,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 103967,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 104388,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 105794,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 106356,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 106764,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 112273,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 112827,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 113249,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 118753,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 119310,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 119737,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 125225,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 125780,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "85851"
+        },
+        {
+          "type": 1,
+          "time": 126201,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 131703,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 132284,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "85851"
+        },
+        {
+          "type": 1,
+          "time": 132686,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 138181,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 138736,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 139156,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 144663,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 145218,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 145646,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 147043,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 147607,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 148014,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 149418,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 149982,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 150405,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 151799,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 152357,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 152764,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 158272,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 158826,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 159249,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 160653,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 161217,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 161639,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 167130,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 167694,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 168091,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 173609,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 174217,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 174593,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 180168,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 180721,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "85851"
+        },
+        {
+          "type": 1,
+          "time": 181138,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "200319"
+        },
+        {
+          "type": 4,
+          "time": 186646,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 187200,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 187623,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 189020,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 189593,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 189997,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "200319"
+        },
+        {
+          "type": 4,
+          "time": 195506,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 196064,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 196499,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "200319"
+        },
+        {
+          "type": 4,
+          "time": 201979,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 202534,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 202952,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 208460,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 209013,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 209453,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 210828,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 211388,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 211811,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 217313,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 217875,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 218295,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 219695,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 220267,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 220669,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 226169,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 226733,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 227153,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 228547,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 229108,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 229529,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 235019,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 235596,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 235997,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 241503,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 242061,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 242483,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "200319"
+        },
+        {
+          "type": 4,
+          "time": 243877,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 244439,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "85851"
+        },
+        {
+          "type": 1,
+          "time": 244857,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 250361,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 250936,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 251342,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 252740,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 253295,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "85851"
+        },
+        {
+          "type": 1,
+          "time": 253719,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "200319"
+        },
+        {
+          "type": 4,
+          "time": 255115,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 255673,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 256075,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "200319"
+        },
+        {
+          "type": 4,
+          "time": 261593,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 262154,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 262576,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 268069,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 268623,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 269044,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 270444,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 270998,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 271405,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 272832,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 273390,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 273811,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 275207,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 275768,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 276186,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 281686,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 282266,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 282669,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 288164,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 288716,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 289138,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 290536,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 291096,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 291545,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 297012,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 297592,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 297982,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 299389,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 299966,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 300374,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 301769,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 302330,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 302731,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "200319"
+        },
+        {
+          "type": 4,
+          "time": 308251,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 308811,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 309233,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "200319"
+        },
+        {
+          "type": 4,
+          "time": 310626,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 311192,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 311607,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 317100,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 317654,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "85851"
+        },
+        {
+          "type": 1,
+          "time": 318061,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "200319"
+        },
+        {
+          "type": 4,
+          "time": 323590,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 324139,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 324564,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 325962,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 326518,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 326950,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 332438,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 333001,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 333403,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 338920,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 339483,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 339903,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 341306,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 341857,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 342277,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 343672,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 344249,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 344656,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 350157,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 350748,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 351138,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 356635,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 357185,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 357607,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 359005,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 359579,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "85851"
+        },
+        {
+          "type": 1,
+          "time": 359981,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "200319"
+        },
+        {
+          "type": 4,
+          "time": 365484,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 366046,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 366466,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 371965,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 372514,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "85851"
+        },
+        {
+          "type": 1,
+          "time": 372934,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 374341,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 374904,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 375312,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "200319"
+        },
+        {
+          "type": 4,
+          "time": 376717,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 377281,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 377701,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "200319"
+        },
+        {
+          "type": 4,
+          "time": 383197,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 383747,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 384200,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 385573,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 386139,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 386561,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 387956,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 388528,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 388937,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 390329,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 390904,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 391311,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 396813,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 397372,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 397795,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 399190,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 399748,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 400201,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 405669,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 406248,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 406670,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 408038,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 408596,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 409013,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 414516,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 415111,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 415483,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 420998,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 421576,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 421982,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "200319"
+        },
+        {
+          "type": 4,
+          "time": 423379,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 423934,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 424358,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 425753,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 426314,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "85851"
+        },
+        {
+          "type": 1,
+          "time": 426716,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 432234,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 432796,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "85851"
+        },
+        {
+          "type": 1,
+          "time": 433217,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 434614,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 435174,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 435592,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "200319"
+        },
+        {
+          "type": 4,
+          "time": 441088,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 441638,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 442063,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 447571,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 448139,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 448545,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 454050,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 454606,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 455031,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 456419,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 456983,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 457389,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 458801,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 459357,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 459778,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 461184,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 461733,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 462139,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 463554,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 464107,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 464529,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 465938,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 466496,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 466921,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 468313,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 468889,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 469294,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 470686,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 471253,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 471668,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 477173,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 477737,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 478140,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 483649,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 484215,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "85851"
+        },
+        {
+          "type": 1,
+          "time": 484623,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 486029,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 486593,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "85851"
+        },
+        {
+          "type": 1,
+          "time": 487014,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 488397,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 488952,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "85851"
+        },
+        {
+          "type": 1,
+          "time": 489373,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 490783,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 491341,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "85851"
+        },
+        {
+          "type": 1,
+          "time": 491765,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "200319"
+        },
+        {
+          "type": 4,
+          "time": 493161,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 493716,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "85851"
+        },
+        {
+          "type": 1,
+          "time": 494123,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 495535,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 496091,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "85851"
+        },
+        {
+          "type": 1,
+          "time": 496514,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "200319"
+        },
+        {
+          "type": 4,
+          "time": 497915,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 498467,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 498886,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 500303,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 500873,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 501279,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 502666,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 503216,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 503639,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 509146,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 509702,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 510106,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 511526,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 512075,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 512497,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 513908,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 514466,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 514918,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 516283,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 516872,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 517263,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 522761,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 523312,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 523733,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 529239,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 529796,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 530215,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 531616,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 532185,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 532591,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 533992,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 534544,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 534967,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 540477,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 541032,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 541435,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "200319"
+        },
+        {
+          "type": 4,
+          "time": 546957,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 547531,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "85851"
+        },
+        {
+          "type": 1,
+          "time": 547952,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 553431,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 553980,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "85851"
+        },
+        {
+          "type": 1,
+          "time": 554405,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 555800,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 556358,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 556762,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 558180,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 558735,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "85851"
+        },
+        {
+          "type": 1,
+          "time": 559153,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 564661,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 565232,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 565646,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 567043,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 567607,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 568030,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 569416,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 569967,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 570388,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 575900,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 576451,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 576872,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 582377,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 582960,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 583357,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 588856,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 589420,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 589840,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 595331,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 595889,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 596310,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 597703,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 598279,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 598686,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 600082,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 600672,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "85851"
+        },
+        {
+          "type": 1,
+          "time": 601075,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 606559,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 607126,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 607544,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "200319"
+        },
+        {
+          "type": 4,
+          "time": 613043,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 613608,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 614013,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 619521,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 620077,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 620496,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 621902,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 622457,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 622873,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 628376,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 628936,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 629358,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 630749,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 631309,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 631733,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 637231,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 637798,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 638216,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 643706,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 644280,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 644684,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 650185,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 650752,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 651169,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 656662,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 657215,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 657639,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 659044,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 659611,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 660030,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 665521,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 666076,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "85851"
+        },
+        {
+          "type": 1,
+          "time": 666497,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "200319"
+        },
+        {
+          "type": 4,
+          "time": 667898,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 668450,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "85851"
+        },
+        {
+          "type": 1,
+          "time": 668872,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "200319"
+        },
+        {
+          "type": 4,
+          "time": 670278,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 670855,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 671262,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "200319"
+        },
+        {
+          "type": 4,
+          "time": 672657,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 673247,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "85851"
+        },
+        {
+          "type": 1,
+          "time": 673638,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "200319"
+        },
+        {
+          "type": 4,
+          "time": 679131,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 679689,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 680123,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 685613,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 686220,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 686592,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 692172,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 692734,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 693154,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 698651,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 699202,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 699622,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 705134,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 705686,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 706091,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 711606,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 712188,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 712591,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 718081,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 718637,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 719062,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 724559,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 725122,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "85851"
+        },
+        {
+          "type": 1,
+          "time": 725548,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "200319"
+        },
+        {
+          "type": 4,
+          "time": 726937,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 727516,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "85851"
+        },
+        {
+          "type": 1,
+          "time": 727920,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "200319"
+        },
+        {
+          "type": 4,
+          "time": 733415,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 733966,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 734388,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "200319"
+        },
+        {
+          "type": 4,
+          "time": 739893,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 740450,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 740873,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 742279,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 742857,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 743265,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 744655,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 745221,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 745637,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 751133,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 751685,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 752090,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 757606,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 758192,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 758595,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 759984,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 760545,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 760965,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 766461,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 767014,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 767421,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 768842,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 769403,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 769826,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 771215,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 771779,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 772201,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 773597,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 774154,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 774576,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 775973,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 776528,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 776982,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 782462,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 783013,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 783419,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "200319"
+        },
+        {
+          "type": 4,
+          "time": 784830,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 785391,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 785810,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 791310,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 791873,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 792295,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 793683,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 794264,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "85851"
+        },
+        {
+          "type": 1,
+          "time": 794669,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 796065,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 796630,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "85851"
+        },
+        {
+          "type": 1,
+          "time": 797077,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 798441,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 798997,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 799404,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 804927,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 805483,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 805904,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 811397,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 811967,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 812373,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 817876,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 818433,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 818872,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 820258,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 820810,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 821232,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 822627,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 823218,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 823606,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 829105,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 829669,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 830077,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 831485,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 832060,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 832474,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 833869,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 834423,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 834826,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 840348,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 840926,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "85851"
+        },
+        {
+          "type": 1,
+          "time": 841326,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "200319"
+        },
+        {
+          "type": 4,
+          "time": 846825,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 847388,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 847810,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 849197,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 849747,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 850154,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 851580,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 852138,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 852559,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "200319"
+        },
+        {
+          "type": 4,
+          "time": 858055,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 858606,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 859029,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "200319"
+        },
+        {
+          "type": 4,
+          "time": 864533,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 865096,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 865512,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 871013,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 871575,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 871981,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 873394,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 873950,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 874371,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 879874,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 880434,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 880857,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 882248,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 882811,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 883231,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 888720,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 889281,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 889702,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 895202,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 895763,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 896184,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 901680,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 902263,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "85851"
+        },
+        {
+          "type": 1,
+          "time": 902670,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "200319"
+        },
+        {
+          "type": 4,
+          "time": 904061,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 904636,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 905043,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 906435,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 907013,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "85851"
+        },
+        {
+          "type": 1,
+          "time": 907404,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "200319"
+        },
+        {
+          "type": 4,
+          "time": 908817,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 909376,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "85851"
+        },
+        {
+          "type": 1,
+          "time": 909794,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 915295,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 915872,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 916310,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "200319"
+        },
+        {
+          "type": 4,
+          "time": 917671,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 918251,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "85851"
+        },
+        {
+          "type": 1,
+          "time": 918652,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 924151,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 924703,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 925122,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 930625,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 931186,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 931607,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 937106,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 937653,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 938059,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 939486,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 940045,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 940466,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 945966,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 946529,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 946981,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 948336,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 948904,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 949309,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 950718,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 951279,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 951699,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 957197,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 957747,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 958152,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 963670,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 964247,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 964654,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 966048,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 966621,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "85851"
+        },
+        {
+          "type": 1,
+          "time": 967030,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "200319"
+        },
+        {
+          "type": 4,
+          "time": 968428,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 968986,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 969387,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 974905,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 975464,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "85851"
+        },
+        {
+          "type": 1,
+          "time": 975887,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "200319"
+        },
+        {
+          "type": 4,
+          "time": 977284,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 977839,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "85851"
+        },
+        {
+          "type": 1,
+          "time": 978262,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "200319"
+        },
+        {
+          "type": 4,
+          "time": 979657,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 980231,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 980637,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 982036,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 982599,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 983027,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 988521,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 989077,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 989482,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 994997,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 995581,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 995981,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 1001480,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 1002043,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 1002484,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 1003851,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 1004404,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 1004809,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 1010333,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 1010907,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 1011311,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 1016803,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 1017355,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 1017778,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 1019187,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 1019762,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 1020154,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "200319"
+        },
+        {
+          "type": 4,
+          "time": 1021562,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 1022122,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 1022544,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "200319"
+        },
+        {
+          "type": 4,
+          "time": 1028041,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 1028593,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 1029013,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "200319"
+        },
+        {
+          "type": 4,
+          "time": 1034522,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 1035076,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "85851"
+        },
+        {
+          "type": 1,
+          "time": 1035482,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "200319"
+        },
+        {
+          "type": 4,
+          "time": 1040998,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 1041575,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 1041981,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 1047481,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 1048049,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 1048466,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 1053958,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 1054517,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 1054936,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 1056328,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 1056903,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 1057311,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 1062807,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 1063357,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 1063778,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 1069297,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 1069842,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 1070262,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 1075769,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 1076327,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 1076731,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 1078145,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 1078701,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 1079121,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 1080518,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 1081076,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "85851"
+        },
+        {
+          "type": 1,
+          "time": 1081481,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "200319"
+        },
+        {
+          "type": 4,
+          "time": 1087002,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 1087574,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 1087983,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 1089382,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 1089934,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "85851"
+        },
+        {
+          "type": 1,
+          "time": 1090355,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 1091754,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 1092325,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "448144"
+        },
+        {
+          "type": 1,
+          "time": 1092716,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 1098233,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 1098795,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "85851"
+        },
+        {
+          "type": 1,
+          "time": 1099215,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "1045669"
+        },
+        {
+          "type": 4,
+          "time": 1104713,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 1105277,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "419409"
+        },
+        {
+          "type": 1,
+          "time": 1105684,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 1111195,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 1111748,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 1112153,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 1113564,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 1114125,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 1114543,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 1120048,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 1120605,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 1121027,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 1122420,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 1122982,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 1123388,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 1124813,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 1125373,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 1125776,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 1127182,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 1127747,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 1128184,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "978622"
+        },
+        {
+          "type": 4,
+          "time": 1133752,
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 1134314,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "80346"
+        },
+        {
+          "type": 1,
+          "time": 1134715,
+          "target": "3518437209731851",
+          "crit": false,
+          "dot": false,
+          "skillId": 290900,
+          "amount": "187475"
+        },
+        {
+          "type": 4,
+          "time": 1135719,
+          "crit": false,
+          "dot": false,
+          "skillId": 20100,
+          "amount": "0"
+        },
+        {
+          "type": 4,
+          "time": 1136038,
+          "crit": false,
+          "dot": false,
+          "skillId": 300930,
+          "amount": "0"
+        },
+        {
+          "type": 1,
+          "time": 1136445,
+          "target": "3518437209731851",
+          "crit": true,
+          "dot": false,
+          "skillId": 300930,
+          "amount": "3713193"
+        }
+      ],
+      "receivedSkillLog": [],
+      "abnormals": [
+        {
+          "id": 99020020,
+          "start": 0,
+          "end": 1136445,
+          "stack": 1
+        },
+        {
+          "id": 100201,
+          "start": 0,
+          "end": 1136445,
+          "stack": 1
+        },
+        {
+          "id": 21010,
+          "start": 1135718,
+          "end": 1136445,
+          "stack": 1
+        },
+        {
+          "id": 830004,
+          "start": 0,
+          "end": 1136445,
+          "stack": 1
+        }
+      ]
+    }
+  ]
+}
